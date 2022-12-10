@@ -1,6 +1,7 @@
 # Format of the commit messages
 
-<tipo>(<scope>): <Tarea>
+![image](https://user-images.githubusercontent.com/73635879/206849376-576ec68c-8cca-488c-a8d1-3642948b1239.png)
+
 
 <cuerpo> 
 
