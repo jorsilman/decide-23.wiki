@@ -31,9 +31,13 @@ Scope puede ser un campo vacío.
 
 # GESTIÓN DE INCIDENCIAS
 Formato de las incidencias
+
+
 ![image](https://user-images.githubusercontent.com/73635879/206849526-9df83c24-a4eb-4cc4-a5ac-6029ded170ca.png)
 
 Para la creación de tareas
+
+
 ![image](https://user-images.githubusercontent.com/73635879/206849534-9ea6d36c-2f23-4cfe-94ce-81d1510428de.png)
 
 A cada issue, le deberemos asignar también una prioridad y una o varias etiquetas, según corresponda:
