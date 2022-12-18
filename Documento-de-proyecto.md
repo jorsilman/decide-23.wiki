@@ -50,7 +50,8 @@ Añadimos exportaciones de censo, en la antigua aplicación si querías exportar
 Visualizado de gráficas, el recuento de votos siempre ha sido muy ambiguo y simple por lo que hemos decidido añadir movimiento y color al visualizado de resultados, al realizar el recuento, vamos al apartado de visualizer y podemos observar como las gráficas nos muestran los resultados de una manera mas amigable e intuitiva, además las gráficas son sensibles al tipo de votación que estan mostrando, cambian con respecto a ellas.
 
 
-Descripción del sistema 
+## Descripción del sistema 
+
 El sistema ha incorporado diferentes funcionalidades, las cuales afectan a los siguientes módulos: voting,census,mixnet,store,booth,postproc.
 
 
@@ -245,7 +246,7 @@ Cuando tengamos ya la funcionalidad desarrollada y testeada, subiremos los cambi
 
 
 
-Entorno de desarrollo 
+## Entorno de desarrollo 
 
 En primer lugar para poder desplegar la aplicación se deberá tener instalado Ubuntu 22.4   y se necesita python, concretamente la versión 3.8.
 Para iniciamos Ubuntu y abrimos una terminal en al que escribimos:
@@ -292,7 +293,7 @@ Tras realizar el cambio, ahora se accederá a la página entrando en la URL nuev
 
 
 
-Ejercicio de propuesta de cambio
+## Ejercicio de propuesta de cambio
 A continuación se detallarán los distintos pasos a seguir para poder implementar un incremento en nuestro proyecto.
 
 Para comenzar, damos por hecho que ya tenemos creado e inicializado el repositorio, y que tenemos creado un entorno virtual en el que decide funcione correctamente. Una vez hecho eso, y teniendo pensado y elegido el incremento funcional que vamos a realizar; en este caso vamos a suponer que queremos implementar un tipo de votación el que puedas seleccionar múltiples respuestas.
@@ -347,7 +348,7 @@ Finalmente, cerraremos la issue creada para la integración y quedará integrado
 
 
 
-Conclusiones y trabajo futuro
+## Conclusiones y trabajo futuro
 
 En primer lugar, a modo de conclusión sobre nuestro proyecto se puede decir que nos ha resultado complejo adaptarnos a trabajar de forma equilibrada. Es decir lo más difícil ha sido la coordinación entre los miembros del equipo. 
 El momento de elegir la funcionalidad a desarrollar por cada miembro del equipo fue tedioso, ya que la inseguridad e incertidumbre que causaba la elección era bastante considerable. Hemos de decir que en muchas ocasiones durante la realización del proyecto nos hemos visto rodeados de dudas y una falta de información sobre lo que se deseaba implementar. Poco a poco se fueron disipando las dudas y cada miembro del equipo encontró la forma de adaptarse e ir adquiriendo los conocimientos necesarios para seguir avanzando a buen ritmo.
@@ -358,7 +359,7 @@ Gracias a este proyecto todo el equipo ha mejorado su manejo en Git Hub y se han
 
 
 
-Propuestas de mejora:
+## Propuestas de mejora:
 Se proponen principalmente dos funcionalidades: 
 Desarrollar votación múltiple, se implementaría dicha funcionalidad porque si intentamos crear una votación múltiple nos da un fallo porque no encuentra el tipo por lo que la solución sería crear un tipo nuevo de votación que sea multipleVoting, ya que el Voting existente no puede ser compatible.
 
