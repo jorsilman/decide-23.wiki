@@ -15,6 +15,8 @@ Ortega García, Manuel | 9
 
 </div></b>
 
+## Enlace al doc en google drive para ver las imagenes: https://docs.google.com/document/d/1nYLnYDUb9k27GZb-dt1K4deT0HoXlqSAG9Tzf3Ox-Sg/edit?usp=sharing
+
 ### Repositorio de código
 https://github.com/jorsilman/decide-23.git
 
